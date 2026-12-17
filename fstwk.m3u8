@@ -41,18 +41,16 @@ https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 http://12channel.bonus-tv.ru/cdn/12channel/playlist_hdhigh.m3u8
 #EXTINF:-1 tvg-id="7-tv" tvg-name="7 TV" group-title="Федеральные",7 TV
 https://v4.proofix.ru/7tv-live/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="anime-tv" tvg-name="Anime TV" group-title="Федеральные",Anime TV
-https://mhd116.iptv2022.com/p/_0F6S76izP6sZPGeL-Scdg,1696280410/streaming/anime_tv/324/1/index.m3u8
 #EXTINF:-1 tvg-id="zvezda" tvg-name="Звезда" group-title="Федеральные",Звезда
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="krasnaya-liniya" tvg-name="Красная линия" group-title="Федеральные",Красная линия
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 tvg-id="moskva-doverie" tvg-name="Москва. Доверие" group-title="Федеральные",Москва. Доверие
-https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1 tvg-id="ntv-stil" tvg-name="НТВ Стиль" group-title="Федеральные",НТВ Стиль
 http://cdn.ntv.ru/th_style/mono.m3u8
 #EXTINF:-1 tvg-id="pervyi-yaroslavskii" tvg-name="Первый Ярославский" group-title="Федеральные",Первый Ярославский
-https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8?offset=-4209&utcstart=1687162210
+https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
 #EXTINF:-1 tvg-id="rossiya-1" tvg-name="Россия 1" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/901/583/3.png" group-title="Федеральные",Россия 1
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="rtr-planeta-evropa" tvg-name="РТР-Планета. Европа" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/901/596/9.png" group-title="Федеральные",РТР-Планета. Европа
@@ -81,70 +79,30 @@ https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
 https://ont.dc.beltelecom.by/ont/ont/playlist.m3u8
 #EXTINF:-1 tvg-id="1mus" tvg-name="1Mus" tvg-logo="https://i.imgur.com/PozF9MT.png" group-title="Беларусь",1Mus
 http://hz1.teleport.cc/HLS/HD.m3u8
-#EXTINF:-1 tvg-id="quadro-4k" tvg-name="QUADRO 4K" group-title="Познавательные",QUADRO 4K
-http://cdn-lb.iptv2022.com/p/-p1SMgaFO9mVI1IVzZHuzQ,1680809251/streaming/quadrohd/324/1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="bolshaya-aziya" tvg-name="Большая Азия" group-title="Познавательные",Большая Азия
 https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ege" tvg-name="ЕГЭ" group-title="Познавательные",ЕГЭ
-http://cdn-lb.iptv2022.com/p/IwYtQ4vwaX-7P5Xzn5m_vg,1672887201/streaming/ege/324/1/index.m3u8
-#EXTINF:-1 tvg-id="zhivi-aktivno" tvg-name="Живи Активно" group-title="Познавательные",Живи Активно
-http://cdn-lb.iptv2022.com/p/Pu9XpQ9GGz5imqWgbgUp9A,1674889742/streaming/zhivi_aktivno/324/1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="kolyma-plyus" tvg-name="Колыма-Плюс" group-title="Познавательные",Колыма-Плюс
 https://tw2ywfm7jbp.a.trbcdn.net/livemaster/7phjk_live-papd7z4v92.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="krik-tv" tvg-name="Крик ТВ" group-title="Познавательные",Крик ТВ
 https://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
-#EXTINF:-1 tvg-id="neizvestnaya-planeta" tvg-name="Неизвестная планета" group-title="Познавательные",Неизвестная планета
-http://cdn-lb.iptv2022.com/p/f6YQbOMgL1h143iczlFg-g,1672887959/streaming/np/324/1/index.m3u8
-#EXTINF:-1 tvg-id="pes-i-ko" tvg-name="Пёс и Ко" group-title="Познавательные",Пёс и Ко
-http://cdn-lb.iptv2022.com/p/rSW2wkmGFuApf-K_Pu6UvQ,1674888325/streaming/pesiko/324/1/tracks-v3a1/mono.m3u8
-#EXTINF:-1 tvg-id="pro-biznes" tvg-name="Про Бизнес" group-title="Познавательные",Про Бизнес
-http://cdn-lb.iptv2022.com/p/r5VKF47MLTH0dMbIx3nPQg,1672887902/streaming/probusiness/324/1/index.m3u8
 #EXTINF:-1 tvg-id="prosveschenie" tvg-name="Просвещение" group-title="Познавательные",Просвещение
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/playlist.m3u8
 #EXTINF:-1 tvg-id="rossiya-k" tvg-name="Россия К" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/153/141/76.jpg" group-title="Познавательные",Россия К
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-fakty" tvg-name="Смотрим 100% Факты" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/152/885/32.png" group-title="Познавательные",Смотрим 100% Факты
 https://stream.smotrim.ru/hls3/fasttv06/playlist.m3u8?entity=channel&id=395&sign=1dc4ca8fb01e025545b0e6e70164cbf6
-#EXTINF:-1 tvg-id="teo-tv" tvg-name="Тео ТВ" group-title="Познавательные",Тео ТВ
-http://cdn-lb.iptv2022.com/p/a44ETRHStpWIVIhyOgjrbA,1681669001/streaming/teo-tv/324/1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="terra-inkognita" tvg-name="Терра Инкогнита" group-title="Познавательные",Терра Инкогнита
-http://cdn-lb.iptv2022.com/p/UOWMtikO0BkxaT6nBUr9wQ,1672887131/streaming/terra/324/1/index.m3u8
-#EXTINF:-1 tvg-id="uspeh" tvg-name="Успех" group-title="Познавательные",Успех
-http://cdn-lb.iptv2022.com/p/vvJbnFUd46Vr2EnzYD7h5Q,1674888488/streaming/uspeh/324/1/tracks-v3a1/mono.m3u8
-#EXTINF:-1 tvg-id="tsentralnoe-televidenie" tvg-name="Центральное телевидение" group-title="Познавательные",Центральное телевидение
-http://cdn-lb.iptv2022.com/p/HDz-Y-eDaZi4o47pShlhWA,1672887357/streaming/centrtv/324/1/index.m3u8
 #EXTINF:-1 tvg-id="eho-tv" tvg-name="Эхо ТВ" group-title="Познавательные",Эхо ТВ
 https://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="anime-kids" tvg-name="Anime Kids" group-title="Детские",Anime Kids
-https://mhd116.iptv2022.com/p/9JrQ4Dkt_VIxy9KycEVIHg,1696280411/streaming/anime_kids/324/1/index.m3u8
-#EXTINF:-1 tvg-id="baby-time-by-bridge" tvg-name="Baby Time by Bridge" group-title="Детские",Baby Time by Bridge
-http://cdn-lb.iptv2022.com/p/iBKmDHEVgOmwzgZf4aa1Rg,1672887638/streaming/baby_time/324/1/index.m3u8
 #EXTINF:-1 tvg-id="universmotri" tvg-name="Universmotri" group-title="Детские",Universmotri
 http://cdn.universmotri.ru/live/hq.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="kapitan-fantastika" tvg-name="Капитан Фантастика" group-title="Детские",Капитан Фантастика
-https://cdn-lb.iptv2022.com/p/13QoSLqoqInfUh8H8cUhaQ,1688590814/streaming/gingerhd/324/1/tracks-v5a1/index.m3u8
-#EXTINF:-1 tvg-id="multsezon" tvg-name="МультСезон" group-title="Детские",МультСезон
-http://cdn-lb.iptv2022.com/p/RdznzVgM1ifqZb8HlQw6ng,1616830737/streaming/multsezon/324/1/index.m3u8
-#EXTINF:-1 tvg-id="pingvin-lolo" tvg-name="Пингвин ЛОЛО" group-title="Детские",Пингвин ЛОЛО
-http://cdn-lb.iptv2022.com/p/-rQJLeCWiRAa76M6nNc5pQ,1672938535/streaming/pingvin/324/1/tracks-v3a1/mono.m3u8
 #EXTINF:-1 tvg-id="radost-moya" tvg-name="Радость моя" group-title="Детские",Радость моя
 http://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
-#EXTINF:-1 tvg-id="skazki-zaiki" tvg-name="Сказки Зайки" group-title="Детские",Сказки Зайки
-http://cdn-lb.iptv2022.com/p/JCO-85ZwP8a2Xj7xVrXt3A,1677498229/streaming/zaj/324/1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-detskoe" tvg-name="Смотрим 100% Детское" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/152/885/19.png" group-title="Детские",Смотрим 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist.m3u8?entity=channel&id=397&sign=3f2815ff49d992157fb3d2e817d17cfa
-#EXTINF:-1 tvg-id="sovetskie-multfilmy" tvg-name="Советские мультфильмы" group-title="Детские",Советские мультфильмы
-http://cdn-lb.iptv2022.com/p/ioXVvgUFwYgyzU5ymjpdRw,1674888525/streaming/rusmult/324/1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="312-kino" tvg-name="312 Кино" group-title="Фильмы",312 Кино
 http://176.126.166.43:1935/live/312kino/playlist.m3u8
-#EXTINF:-1 tvg-id="novella-tv" tvg-name="Novella TV" group-title="Фильмы",Novella TV
-https://mhd116.iptv2022.com/p/prXVPY4lemQXr92z7woCnA,1696280410/streaming/telenovella/324/1/index.m3u8
 #EXTINF:-1 tvg-id="kino-1" tvg-name="Кино 1" group-title="Фильмы",Кино 1
 http://kino-1.catcast.tv/content/38617/index.m3u8
-#EXTINF:-1 tvg-id="kinomenyu" tvg-name="КиноМеню" group-title="Фильмы",КиноМеню
-http://cdn-lb.iptv2022.com/p/uSOjPXzOPozRJK5OvyoooA,1674072031/streaming/kinomenu/324/1/index.m3u8
-#EXTINF:-1 tvg-id="kinosezon" tvg-name="Киносезон" group-title="Фильмы",Киносезон
-http://cdn-lb.iptv2022.com/p/4UgQj2YCDFs9_TAa-5JE4w,1682616396/streaming/kinosezon/324/1/index.m3u8
 #EXTINF:-1 tvg-id="ntv-serial" tvg-name="НТВ Сериал" group-title="Фильмы",НТВ Сериал
 http://cdn.ntv.ru/th_serial/mono.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-klassika" tvg-name="Смотрим 100% Классика" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/152/885/25.png" group-title="Фильмы",Смотрим 100% Классика
@@ -159,3 +117,43 @@ https://stream.smotrim.ru/hls3/fasttv04/playlist.m3u8?entity=channel&id=399&sign
 https://tvoetv.space/tvoetv/video.m3u8
 #EXTINF:-1 tvg-id="chestnyy-detektiv" tvg-name="Честный детектив" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/152/885/33.png" group-title="Фильмы",Честный детектив
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="izvestiya" tvg-name="Известия" tvg-logo="https://i.imgur.com/r5HzA6J.png" group-title="Новости",Известия
+https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:-1 tvg-id="mir-24" tvg-name="МИР 24" tvg-logo="https://i.imgur.com/dj9c8Yd.png" group-title="Новости",МИР 24
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="ntv" tvg-name="НТВ" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Федеральные",НТВ
+https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
+#EXTINF:-1 tvg-id="tv-tsentr" tvg-name="ТВ Центр" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TV_Tsentr_2013_Logo.svg/250px-TV_Tsentr_2013_Logo.svg.png" group-title="Федеральные",ТВ Центр
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="belarus-4-gomel" tvg-name="Беларусь 4 Гомель" tvg-logo="https://i.imgur.com/XNkQrMr.png" group-title="Беларусь",Беларусь 4 Гомель
+https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="vitebsk" tvg-name="Витебск" tvg-logo="https://i.imgur.com/qr26qQn.png" group-title="Беларусь",Витебск
+https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="voentv" tvg-name="ВоенТВ" tvg-logo="https://beltelecom.by/sites/default/files/2026-02/img-news-btk-new-channel-voentv_0.png" group-title="Беларусь",ВоенТВ
+http://media1.skifnet.by/voentv/index.m3u8
+#EXTINF:-1 tvg-id="soyuznyy" tvg-name="Союзный" tvg-logo="https://www.mtis.by/upload/medialibrary/717/v07nk6rmf6m1mno8ujhbkcg8nstkfjgv/Slide%2016_9%20-%2050.png" group-title="Беларусь",Союзный
+https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
+#EXTINF:-1 tvg-id="sport-tv-by" tvg-name="Спорт ТВ" tvg-logo="https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png" group-title="Беларусь",Спорт ТВ
+http://media1.skifnet.by/sporttv/index.m3u8
+#EXTINF:-1 tvg-id="ministerstvo-idey" tvg-name="Министерство идей" tvg-logo="https://i.imgur.com/3P0uvHD.png" group-title="Познавательные",Министерство идей
+https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
+#EXTINF:-1 tvg-id="karusel" tvg-name="Карусель" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Детские",Карусель
+https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
+#EXTINF:-1 tvg-id="solntse" tvg-name="Солнце" tvg-logo="https://i.imgur.com/HCefxaK.png" group-title="Детские",Солнце
+https://tv.mediacdn.ru/live/solntse/playlist.m3u8
+#EXTINF:-1 tvg-id="tamyr" tvg-name="Тамыр" tvg-logo="https://i.imgur.com/Ia3acCB.png" group-title="Детские",Тамыр
+https://bstonline.mediacdn.ru/cdn/tamyr/playlist.m3u8
+#EXTINF:-1 tvg-id="pervyy-otdel" tvg-name="Первый отдел" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/perv_otdel_llive.jpg" group-title="Фильмы",Первый отдел
+https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-gorkogo" tvg-name="Смотрим 100% Горького" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg" group-title="Фильмы",Смотрим 100% Горького
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-serial" tvg-name="Смотрим 100% Сериал" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg" group-title="Фильмы",Смотрим 100% Сериал
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
+#EXTINF:-1 tvg-id="klyukva-tv" tvg-name="Клюква ТВ" tvg-logo="https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png" group-title="Развлекательные",Клюква ТВ
+https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-k-odnomu" tvg-name="Смотрим 100% К одному" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg" group-title="Развлекательные",Смотрим 100% К одному
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-tok-shou" tvg-name="Смотрим 100% Ток-шоу" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg" group-title="Развлекательные",Смотрим 100% Ток-шоу
+https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
+#EXTINF:-1 tvg-id="tvoe-tv-yumor" tvg-name="Твое ТВ Юмор" tvg-logo="https://smotret.tv/images/tvoe-tv-yumor.webp" group-title="Развлекательные",Твое ТВ Юмор
+https://tvoetv.space/tvoetv_humor/index.m3u8
